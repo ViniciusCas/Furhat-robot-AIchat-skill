@@ -10,26 +10,12 @@ import furhatos.app.chatAgent.setting.GazeAversion
 
 val LLMChat = state(Parent) {
     onEntry {
-        delay(300)
-        Furhat.dialogHistory.clear()
-        reentry()
-    }
-
-    onReentry {
-        furhat.listen()
-    }
-
-    onResponse {
         furhat.gesture(GazeAversion(2.0))
         val response = call {
             activePersona.getNextResponse()
         } as String
         furhat.say(response)
-        reentry()
+        terminate()
     }
-
-        onNoResponse {
-            reentry()
-        }
-    }
+}
     

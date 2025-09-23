@@ -19,7 +19,7 @@ import furhatos.util.CommonUtils
 import java.io.File
 
 /** Flow parameters */
-var testMode: Boolean = true
+var testMode: Boolean = false
 var noMatch = 0
 var noInput = 0
 
