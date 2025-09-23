@@ -1,0 +1,15 @@
+package furhatos.app.chatAgent
+
+import furhatos.app.chatAgent.flow.Init
+import furhatos.skills.Skill
+import furhatos.flow.kotlin.*
+
+class MyAdvancedSkill : Skill() {
+    override fun start() {
+        Flow().run(Init)
+    }
+}
+
+fun main(args: Array<String>) {
+    Skill.main(args)
+}
