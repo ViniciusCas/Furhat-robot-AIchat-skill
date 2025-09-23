@@ -7,7 +7,25 @@ build/
 /.idea
 save_flow.xml
 *.iml
+<<<<<<< HEAD
+<<<<<<< HEAD
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> 9b68d82 (Security changes)
+.env
+=======
 
+>>>>>>> 1d0c84d (First commit)
+=======
+
+>>>>>>> 1d0c84d (First commit)
+<<<<<<< HEAD
+=======
+
+>>>>>>> 1d0c84d (First commit)
+=======
+>>>>>>> 9b68d82 (Security changes)
 # Created by https://www.toptal.com/developers/gitignore/api/kotlin
 # Edit at https://www.toptal.com/developers/gitignore?templates=kotlin
 

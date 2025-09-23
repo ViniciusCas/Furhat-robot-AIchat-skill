@@ -6,12 +6,10 @@ import furhatos.flow.kotlin.DialogHistory
 import furhatos.flow.kotlin.Furhat
 import furhatos.app.chatAgent.flow.log
 
-
 /** API Key to GPT3 language model. Get access to the API and generate your key from: https://openai.com/api/ **/
-val serviceKey = // Add openai api key 
+val serviceKey =  // Add openai api key
 
 class OpenAIChatbot(val description: String, val userName: String, val agentName: String) {
-
     val service = OpenAiService(serviceKey)
 
     // Read more about these settings: https://beta.openai.com/docs/introduction
@@ -92,9 +90,33 @@ Aborde cada interação como uma conversa genuína, e não como uma tarefa a ser
 """
 
 
+<<<<<<< HEAD
+<<<<<<< HEAD
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> 9b68d82 (Security changes)
+//        log.debug("-----")
+//        log.info(prompt)
+//        log.debug("-----")
+=======
         log.debug("-----")
         log.info(prompt)
         log.debug("-----")
+>>>>>>> 1d0c84d (First commit)
+=======
+        log.debug("-----")
+        log.info(prompt)
+        log.debug("-----")
+>>>>>>> 1d0c84d (First commit)
+<<<<<<< HEAD
+=======
+        log.debug("-----")
+        log.info(prompt)
+        log.debug("-----")
+>>>>>>> 1d0c84d (First commit)
+=======
+>>>>>>> 9b68d82 (Security changes)
 
         val completionRequest = CompletionRequest.builder()
             .temperature(temperature)
